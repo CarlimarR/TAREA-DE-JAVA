@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script> <!-- Importacion de Vue -->
+</head>
+<body>
+    <header>
+        <h1>About Me c:</h1>
+    </header>
+    <section id="Me">
+        <h2>HELLOOOUUU</h2>
+        <p>{{Name}}</p>
+        <p>{{ LastName }}</p>
+        <p>{{ Age }}</p>
+        <p>My Favorite Movie <a v-bind:href="favoriteMovie">TRAILER</a></p> <!-- v-bind es para conectar el html con el js -->
+        <p>{{ favoriteNumber }}</p>
+        <p>{{ miEdadEn5Años() }}</p> <!-- con la doble llave muestro lo que estoy conectando desde la app.js al html -->
+    </section>
+    <script src="app.js"></script> <!-- Importar App -->
+</body>
+</html>
